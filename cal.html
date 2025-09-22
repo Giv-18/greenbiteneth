@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBite | Calorie Calculator</title>
+  <link rel="stylesheet" href="css/cal.css">
+  <script src="js/cal.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Calorie & Nutrition Calculator</h1>
+  </header>
+
+  <main>
+    <form id="calc-form">
+      <label>Age (years): <input type="number" id="age" required></label><br><br>
+      <label>Gender:
+        <select id="gender" required>
+          <option value="">Select</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </label><br><br>
+      <label>Height (cm): <input type="number" id="height" required></label><br><br>
+      <label>Weight (kg): <input type="number" id="weight" required></label><br><br>
+      <label>Activity Level:
+        <select id="activity" required>
+          <option value="">Select</option>
+          <option value="1.2">Sedentary</option>
+          <option value="1.375">Lightly active</option>
+          <option value="1.55">Moderately active</option>
+          <option value="1.725">Very active</option>
+          <option value="1.9">Super active</option>
+        </select>
+      </label><br><br>
+      <button type="submit">Calculate</button>
+    </form>
+
+    <div id="results" style="display:none;">
+      <h2>Results</h2>
+      <p><strong>BMR:</strong> <span id="bmr"></span> kcal/day</p>
+      <p><strong>TDEE:</strong> <span id="tdee"></span> kcal/day</p>
+
+      <h3>Macronutrient Breakdown</h3>
+      <p>Carbs: <span id="carbs"></span> g</p>
+      <div class="bar"><div id="carbs-bar"></div></div>
+
+      <p>Protein: <span id="protein"></span> g</p>
+      <div class="bar"><div id="protein-bar"></div></div>
+
+      <p>Fat: <span id="fat"></span> g</p>
+      <div class="bar"><div id="fat-bar"></div></div>
+    </div>
+  </main>
+
+  
+</body>
+</html>

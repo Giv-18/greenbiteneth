@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: url('../images/river.jpg') center/cover no-repeat fixed;
+  background-size: cover;
+  padding: 20px;
+}
+
+h1 {
+  color: #d3dad9;
+}
+
+p,h2{
+  color: #fff;
+}
+
+.breathing-circle {
+  margin: 20px auto;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #0d764e;
+  animation: breathe 8s infinite;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.5); }
+}
+
+.controls {
+  margin: 20px;
+}
+
+.timer {
+  font-size: 1.5em;
+  margin: 20px;
+}
+
+.sessions {
+  margin-top: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #0d5c3e;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #205b50;
+}

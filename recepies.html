@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBite | Healthy Recipes</title>
+  <link rel="stylesheet" href="css/recepies.css">
+  <script src="js/recepies.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>GreenBite Healthy Recipes</h1>
+    <input type="text" id="search" placeholder="Search recipes...">
+  </header>
+
+  <main id="recipe-container">
+    <!-- Recipes will be added by JavaScript -->
+  </main>
+
+  <!-- Modal -->
+  <div id="recipe-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-btn">&times;</span>
+      <h2 id="modal-title"></h2>
+      <img id="modal-img" alt="">
+      <p id="modal-desc"></p>
+
+      <h3>Ingredients</h3>
+      <ul id="modal-ingredients"></ul>
+
+      <h3>Steps</h3>
+      <ol id="modal-steps"></ol>
+
+      <h3>Nutrition Info</h3>
+      <table border="1" id="modal-nutrition"></table>
+    </div>
+  </div>
+
+</body>
+</html>

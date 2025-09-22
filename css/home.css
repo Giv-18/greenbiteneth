@@ -1,0 +1,98 @@
+/* Basic reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Header */
+header {
+  background: #5f9332;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav {
+  display: none;
+}
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+#menu-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  size: 10px;
+}
+
+
+
+/* Hero */
+.hero {
+  padding: 40px;
+  text-align: center;
+  background: #f0fdf4;
+}
+.hero h2 {
+  color: #2a9d45;
+}
+
+/* Tip */
+.tip {
+  padding: 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+/* Newsletter */
+.newsletter {
+  padding: 20px;
+  text-align: center;
+  background: #f0f0f0;
+}
+.newsletter input {
+  padding: 8px;
+  margin-right: 5px;
+}
+.newsletter button {
+  padding: 8px 12px;
+  background: #2a9d45;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: #2a9d45;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* Show menu on small screens */
+@media (max-width: 600px) {
+  header nav {
+    display: block;
+    background: #2a9d45;
+    margin-top: 10px;
+  }
+  header nav a {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}

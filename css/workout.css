@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  background: url('../images/sport.jpg') center/cover no-repeat fixed;
+  background-size:cover;
+}
+
+header {
+  background: #5f9332;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+#workout-plan {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+#exercise-list li {
+  cursor: pointer;
+  margin: 8px 0;
+  padding: 5px;
+  border-bottom: 1px solid #ddd;
+}
+
+#exercise-list li:hover {
+  background: #f0f0f0;
+}

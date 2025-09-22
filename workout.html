@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBite | Workout Generator</title>
+  <link rel="stylesheet" href="css/workout.css">
+  <script src="js/workout.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Workout Generator</h1>
+  </header>
+
+  <main>
+    <form id="workout-form">
+      <label>Choose Body Part:
+        <select id="body-part" required>
+          <option value="">Select</option>
+          <option value="arms">Arms</option>
+          <option value="legs">Legs</option>
+          <option value="full">Full Body</option>
+        </select>
+      </label>
+      <br><br>
+
+      <label>Equipment:
+        <select id="equipment" required>
+          <option value="">Select</option>
+          <option value="none">None</option>
+          <option value="dumbbells">Dumbbells</option>
+        </select>
+      </label>
+      <br><br>
+
+      <button type="submit">Generate Workout</button>
+    </form>
+
+    <div id="workout-plan" style="display:none;">
+      <h2>Your Workout Plan</h2>
+      <ul id="exercise-list"></ul>
+
+      <h3>Timer</h3>
+      <p id="timer">Click an exercise to start the countdown</p>
+    </div>
+  </main>
+
+  
+</body>
+</html>

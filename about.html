@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBite | Contact & Feedback</title>
+  <link rel="stylesheet" href="css/about.css">
+  <script src="js/about.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Contact & Feedback</h1>
+  </header>
+
+  <main>
+    <!-- Feedback Form -->
+    <section>
+      <h2>Send us your feedback</h2>
+      <form id="feedback-form">
+        <label>Name: <input type="text" id="name" required></label><br><br>
+        <label>Email: <input type="email" id="email" required></label><br><br>
+        <label>Message:<br>
+          <textarea id="message" rows="5" cols="60" required></textarea>
+        </label><br><br>
+        <button type="submit">Submit Feedback</button>
+      </form>
+      <p id="confirmation" style="color:green; font-weight:bold;"></p>
+    </section>
+
+    <!-- Embedded Map -->
+    <section>
+      <h2>Our Location</h2>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.940350527206!2d79.859437!3d7.200839!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae259e0e33a12b5%3A0x13a4d1a6f6e0f6d7!2sNegombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" 
+        width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section>
+      <h2>FAQs</h2>
+      <div class="faq">
+        <button class="faq-question">What is GreenBite?</button>
+        <div class="faq-answer">
+          <p>GreenBite is a wellness brand promoting healthy living through meals, exercise, and mindfulness.</p>
+        </div>
+
+        <button class="faq-question">How can I join your programs?</button>
+        <div class="faq-answer">
+          <p>You can contact us via this page or subscribe to our newsletter for updates.</p>
+        </div>
+
+        <button class="faq-question">Do you offer online support?</button>
+        <div class="faq-answer">
+          <p>Yes, we offer online consultations and virtual workout sessions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+</body>
+</html>
